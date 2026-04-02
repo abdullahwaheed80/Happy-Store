@@ -1,0 +1,190 @@
+body {
+  /*background-image: url('images/image_f507eb8d.png');*/
+  background-color: black;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+.content {
+  background-color: rgb(254, 254, 254);
+  margin: -280px 1px;
+  padding: 250px 20px 20px 20px;
+}
+
+.content-image {
+  margin: -59px 1px;
+  padding: 79px 10px 9px 49px;
+  display: block;
+
+  top: 15px;
+
+  left: 15px;
+
+  z-index: 10;
+
+  position: absolute;
+  color:  rgb(255, 255, 255); 
+}
+
+.main-heading {
+  text-align: center;
+  font-size: 47px;
+  color: #ffffff;
+  margin: 574px 151px -543px 151px;
+  border: 4px solid;
+  border-radius: 40px;
+  border-color: rgb(27, 20, 108);
+  box-shadow: 2px 4px 6px 8px rgba(16, 80, 177, 0.322);
+}
+
+.table {
+ background-color: rgba(255, 255, 255, 0);
+  color: #f0f8ff;
+  padding: 18em;
+  margin: 641px 0px 0px 150px;
+  width: 95px;
+  border-radius: 54px;
+  border-color: rgb(255, 250, 250);
+  text-align: center;
+  box-sizing: border-box;
+  border-style: solid;
+  border-width: 6px;
+  border-color: rgb(27, 20, 108);
+  box-shadow: 2px 4px 6px 8px rgba(16, 80, 177, 0.322);
+
+}
+
+.text {
+  color: rgb(255, 255, 255);
+  font-family: fantasy;
+  padding: 0px 93px 10px 15px;
+  border-width: 0px;
+  position: absolute;
+  text-align: center;
+  text-shadow: 10px 10px 5px rgba(104, 181, 220, 0.543);
+  display: block;
+  margin: 104px -100px -316px -242px;
+}
+
+.product-image {
+  padding: 101px 34px 42px -10px;
+  margin: -264px 0px -67px -270px;
+  width: 539px;
+  height: 500px;
+  border-radius: 40px;
+}
+
+.table2 {
+  background-color: rgba(255, 255, 255, 0);
+  color: #f0f8ff;
+  padding: 18em;
+  margin: -761px -1739px 0px 1133px;
+  width: 95px;
+  border-radius: 54px;
+  border-color: rgb(255, 250, 250);
+  text-align: center;
+  position: relative;
+  border-collapse: collapse;
+  box-sizing: border-box;
+  border-style: solid;
+  border-width: 6px;
+  border-color: rgb(27, 20, 108);
+  box-shadow: 2px 4px 6px 8px rgba(16, 80, 177, 0.322);
+
+}
+
+.text2 {
+  color: rgb(255, 255, 255);
+  font-family: fantasy;
+  padding: 51px;
+  border-width: 0px;
+  position: absolute;
+  border-collapse: collapse;
+  text-align: center;
+  display: block;
+  margin: 63px -1739px -323px -213px;
+  text-shadow: 10px 10px 5px rgba(104, 181, 220, 0.543);
+}
+
+.table3 {
+  background-color: rgba(255, 255, 255, 0);
+  color: #f0f8ff;
+  padding: 18em;
+  margin: 134px -9px 1px 147px;
+  width: 95px;
+  border-radius: 54px;
+  border-color: rgb(255, 250, 250);
+  text-align: center;
+  position: relative;
+  border-collapse: collapse;
+  box-sizing: border-box;
+  border-style: solid;
+  border-width: 6px;
+  border-color: rgb(27, 20, 108);
+  box-shadow: 2px 4px 6px 8px rgba(16, 80, 177, 0.322);
+
+
+}
+
+.text3 {
+  color: rgb(255, 255, 255);
+  font-family: fantasy;
+  padding: 10px;
+  border-width: 0px;
+  position: absolute;
+  border-collapse: collapse;
+  text-align: center;
+  text-shadow: 10px 10px 5px rgba(104, 181, 220, 0.543);
+  display: block;
+  margin: 97px -100px -316px -177px;
+}
+
+.table4 {
+  background-color: rgba(255, 255, 255, 0);
+  color: #f0f8ff;
+  padding: 18em;
+  margin: -762px -9px 1px 1135px;
+  width: 95px;
+  border-radius: 54px;
+  border-color: rgb(255, 250, 250);
+  text-align: center;
+  position: relative;
+  border-collapse: collapse;
+  box-sizing: border-box;
+  border-style: solid;
+  border-width: 6px;
+  border-color: rgb(27, 20, 108);
+  box-shadow: 2px 4px 6px 8px rgba(16, 80, 177, 0.322);
+}
+
+.text4 {
+  color: rgb(255, 255, 255);
+  font-family: fantasy;
+  padding: 10px;
+  text-shadow: 10px 10px 5px rgba(104, 181, 220, 0.543);
+  border-width: 0px;
+  position: absolute;
+  border-collapse: collapse;
+  text-align: center;
+  display: block;
+  margin: 94px -100px -316px -220px;
+}
+
+a {
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+}
+
+a:hover {
+  color: rgb(0, 81, 255);
+}
+
+a {
+  animation: infinite;
+  transition: 0.3s;
+}

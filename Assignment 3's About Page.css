@@ -1,0 +1,72 @@
+body {
+    /*background-image: url(images/Bright\ and\ vibrant\ rainbow\ arc.png );*/
+    background-color: black;
+    color: white;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 465px 0px 0px 0px;
+}
+
+.content {
+    background-color: rgba(254, 254, 254, 0);
+    margin: -280px 1px;
+    padding: 250px 20px 20px 20px;
+}
+
+.content-image {
+    margin: -59px 1px;
+    padding: 79px 10px 9px 49px;
+    display: block;
+    top: 15px;
+    left: 15px;
+    z-index: 10;
+    position: absolute;
+}
+
+h1,
+p {
+    text-align: center;
+    text-shadow: 10px 10px 5px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+    font-size: 50px;
+}
+
+p {
+    font-size: 24px;
+}
+
+.button1 {
+    margin: 10px 890px;
+    padding: 16px 34px 16px 34px;
+    color: rgb(255, 255, 255);
+    border: 4px solid rgb(27, 20, 108);
+    font-size: 18px;
+    font-weight: 700;
+    font-style: italic;
+    cursor: pointer;
+    border-radius: 50px;
+    text-align: center;
+    background-color: rgba(253, 253, 253, 0);
+    box-shadow: 2px 4px 6px 8px rgba(16, 80, 177, 0.322);
+}
+
+button:hover {
+    background-color: yellow;
+    animation: infinite;
+}
+
+a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+}
+
+a:hover {
+    color: rgb(41, 94, 209);
+}
+
+a {
+    animation: infinite;
+    transition: 0.3s;
+}

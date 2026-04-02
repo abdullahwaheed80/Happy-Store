@@ -1,0 +1,308 @@
+body {
+  /*background-image: url('images/image_f507eb8d.png');*/
+  background-color: black;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+.content {
+  background-color: rgb(254, 254, 254);
+  margin: -280px 1px;
+  padding: 250px 20px 20px 20px;
+}
+
+.content-image {
+  margin: -59px 1px;
+  padding: 79px 10px 9px 49px;
+  display: block;
+
+  top: 15px;
+
+  left: 15px;
+
+  z-index: 10;
+
+  position: absolute;
+  color:  rgb(255, 255, 255); 
+}
+
+a {
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+  color: white;
+}
+
+a:hover {
+  color: rgb(0, 81, 255);
+}
+
+a {
+  animation: infinite;
+  transition: 0.3s;
+}
+
+.search {
+  position: absolute;
+  top: 30px;
+  right: 20px;
+  padding: 2px 20px 20px 20px;
+
+}
+input::placeholder {
+  color: white; 
+  opacity: 1; /* It ensures the color isn't faded out by the browser */
+}
+
+input[type="search"] {
+  padding: 8px 15px;
+  border-radius: 600px;
+  border: 4px solid rgb(27, 20, 108);
+  width: 350px;
+  height: 60px;
+  font-size: large;
+  font-family: fantasy;
+  background-color: transparent;
+  font-weight: 400;
+  color: rgb(27, 20, 108);
+  box-shadow: 2px 4px 6px 8px rgba(16, 80, 177, 0.322);
+}
+
+.magnifier {
+  margin: 10px 11px 10px 11px;
+  background: none;
+  cursor: pointer;
+  font-size: 19.2px;
+  border: 4px solid rgb(27, 20, 108);
+  border-radius: 600px;
+  width: 67px;
+  height: 60px;
+  background-color: transparent;
+  box-shadow: 2px 4px 6px 8px rgba(16, 80, 177, 0.322);
+}
+
+.container {
+  padding: 7px 37px 10px 10px;
+  text-align: center;
+  margin: 500px 18px 6px 644px;
+  border: 5px solid rgb(27, 20, 108);
+  border-radius: 600px;
+  border-style: solid;
+  border-width: 4px;
+  position: absolute;
+  box-shadow: 2px 4px 6px 8px rgba(16, 80, 177, 0.322);
+  color:  rgb(255, 255, 255); 
+   
+}
+
+li {
+  padding: 20px;
+  margin: -21px;
+  display: inline-block;
+  width: fit-content;
+  margin-left: 10px;
+  margin-right: 10px;
+  font-size: 20px;
+  font-family: fantasy;
+}
+
+li:hover {
+  background-color: yellow;
+  border-radius: 600px;
+}
+
+li {
+  transition: 0.3s;
+}
+
+.table {
+  background-color: rgba(255, 255, 255, 0);
+  color: #f0f8ff;
+  padding: 18em;
+  margin: 641px 0px 0px 150px;
+  width: 95px;
+  border-radius: 54px;
+  border-color: rgb(255, 250, 250);
+  text-align: center;
+  box-sizing: border-box;
+  border-style: solid;
+  border-width: 6px;
+  border-color: rgb(27, 20, 108);
+  box-shadow: 2px 4px 6px 8px rgba(16, 80, 177, 0.322);
+
+}
+
+.text {
+  color: rgb(255, 255, 255);
+  font-family: serif;
+  padding: 0px 93px 10px 15px;
+  border-width: 0px;
+  position: absolute;
+  text-align: center;
+  text-shadow: 10px 10px 5px rgba(104, 181, 220, 0.543);
+  display: block;
+  margin: 104px -100px -316px -242px;
+
+}
+
+.product-image {
+  padding: 101px 34px 42px -10px;
+  margin: -264px 0px -67px -270px;
+  width: 539px;
+  height: 500px;
+  border-radius: 40px;
+}
+
+.table2 {
+  background-color: rgba(255, 255, 255, 0);
+  color: #f0f8ff;
+  padding: 18em;
+  margin: -761px -1739px 0px 1133px;
+  width: 95px;
+  border-radius: 54px;
+  border-color: rgb(255, 250, 250);
+  text-align: center;
+  box-sizing: border-box;
+  border-style: solid;
+  border-width: 6px;
+  border-color: rgb(27, 20, 108);
+  box-shadow: 2px 4px 6px 8px rgba(16, 80, 177, 0.322);
+
+}
+
+.text2 {
+  color: rgb(253, 253, 253);
+  font-family: serif;
+  padding: 51px;
+  border-width: 0px;
+  position: absolute;
+  text-align: center;
+  display: block;
+  margin: 63px -1739px -323px -166px;  /* -213px*/
+  text-shadow: 10px 10px 5px rgba(104, 181, 220, 0.543);
+}
+
+.table3 {
+  background-color: rgba(255, 255, 255, 0);
+  color: #f0f8ff;
+  padding: 18em;
+  margin: 134px -9px 0px 147px;
+  width: 95px;
+  border-radius: 54px;
+  border-color: rgb(255, 250, 250);
+  text-align: center;
+  box-sizing: border-box;
+  border-style: solid;
+  border-width: 6px;
+  border-color: rgb(27, 20, 108);
+  box-shadow: 2px 4px 6px 8px rgba(16, 80, 177, 0.322);
+
+}
+
+.text3 {
+  color: rgb(255, 255, 255);
+  font-family: serif;
+  padding: 10px;
+  border-width: 0px;
+  position: absolute;
+  text-align: center;
+  display: block;
+  margin: 97px -100px -316px -150px;
+  text-shadow: 10px 10px 5px rgba(104, 181, 220, 0.543);
+}
+
+.table4 {
+  background-color: rgba(255, 255, 255, 0);
+  color: #f0f8ff;
+  padding: 18em;
+  margin: -762px -9px 40px 1135px;
+  width: 95px;
+  border-radius: 54px;
+  text-align: center;
+  
+  box-sizing: border-box;
+  border-style: solid;
+  border-width: 6px;
+  border-color: rgb(27, 20, 108);
+  box-shadow: 2px 4px 6px 8px rgba(16, 80, 177, 0.322);
+}
+
+.text4{
+  color: rgb(255, 255, 255);
+  font-family: serif;
+  padding: 0px 93px 10px 15px;
+  border-width: 0px;
+  position: absolute;
+  text-align: center;
+  display: block;
+  margin: 104px -100px -316px -220px;
+  text-shadow: 10px 10px 5px rgba(104, 181, 220, 0.543);
+}
+
+footer {
+  background-color: #3a3a3a;
+  padding: 20px;
+  font-size: 28px;
+  color: rgb(255, 255, 255);
+  font-weight: 700;
+  margin: 90px 0px 0px 0px;
+  
+}
+.customer{
+  display: block;
+  padding: 10px 10px 10px 10px;
+  color: rgb(255, 255, 255);
+}
+.newsletter{
+     display: flex;
+     padding: 10px 10px 10px 10px;
+     margin: 10px 10px 10px 623px;
+}
+.paragraph{
+  display: flex;
+  padding: 0px 10px 10px 457px;
+  margin: -460px 10px 10px 177px;
+}
+input[type="email"]  {
+  padding: 8px 15px;
+  border-radius: 600px;
+  border: 2px solid rgb(255, 255, 255);
+  width: 346px;
+  height: 35px;
+  font-size: large;
+  font-family: fantasy;
+  background-color: transparent;
+  font-weight: 400;
+  color: rgb(255, 255, 255);
+}
+.subscribe{
+  display: flex;
+   padding: 0px 10px 10px 622px;
+  margin: 10px 10px 10px 10px;
+   color: rgb(255, 255, 255);
+}
+.checkbox{
+  display: flex;
+  padding: 10px 10px 10px 10px;
+  margin: 10px 10px 10px 623px;
+}
+.footer-button{
+    padding: 16px 34px 16px 34px;
+    background-color: rgba(253, 253, 253, 0);
+    color: rgb(255, 255, 255);
+    font-size: 18px;
+    font-weight: 700;
+    font-style: italic;
+    cursor: pointer;
+    border-radius: 50px;
+    background-color: rgba(253, 253, 253, 0);
+    
+}
+.footer-button:hover {
+    background-color: yellow;
+    animation: infinite;
+}
